@@ -1,0 +1,1 @@
+Trained model artifacts (`anomaly_model.pkl`, `classification_model.pkl`, `prediction_model.pkl`) should be created by a training script after fitting the corresponding pipelines. They are intentionally not represented by empty or invalid pickle files.
